@@ -1,9 +1,0 @@
-check,agreement,kappa,manual0_auto1,manual1_auto0
-feat_empty_isset,0.625,0.302,13,2
-feat_type_validation,0.675,0.312,11,2
-feat_sanitization,0.75,0.219,10,0
-feat_checkin_before_checkout,0.575,0.15,17,0
-feat_past_date,0.725,-0.009,6,5
-feat_nights_calc,0.75,0.265,9,1
-feat_price_mapping,0.55,0.065,16,2
-feat_budget_compare,0.8,0.494,8,0

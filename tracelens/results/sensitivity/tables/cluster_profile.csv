@@ -1,3 +1,0 @@
-cluster,n,coverage_mean,loc_mean,feat_empty_isset,feat_type_validation,feat_sanitization,feat_checkin_before_checkout,feat_past_date,feat_nights_calc,feat_price_mapping,feat_budget_compare,grade_count,grade_mean,grade_std
-non-validating,5,1.8,67.6,0.2,0.2,0.4,0.2,0.2,0.4,0.2,0.0,5,68.4,14.0
-validating,29,4.93,84.17,0.66,0.45,0.17,0.48,0.17,1.0,1.0,1.0,29,83.8,13.8
