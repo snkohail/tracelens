@@ -1,0 +1,13 @@
+feature,label,rho,p,p_holm
+feat_budget_compare,Budget comparison,0.4,0.019,0.228
+feat_nights_calc,Nights calculation,0.345,0.045,0.499
+feat_price_mapping,Room-price mapping,0.299,0.085,0.853
+code_structure,Code structure (1-4),0.287,0.099,0.894
+feat_past_date,Past-date rejection,0.21,0.234,1.0
+total_features,Validation coverage (0-8),0.199,0.259,1.0
+loc,Lines of code,0.19,0.282,1.0
+server_score,Weighted server score,0.187,0.29,1.0
+feat_empty_isset,Empty-field check,0.144,0.417,1.0
+feat_checkin_before_checkout,Check-in before check-out,0.043,0.811,1.0
+feat_type_validation,Type validation,-0.028,0.877,1.0
+feat_sanitization,Input sanitisation,-0.119,0.502,1.0
