@@ -1,0 +1,32 @@
+Student: write me the code for a hotel booking page in php with room type standard deluxe suite, check in, check out, budget and total cost
+
+ChatGPT: Here is a complete single-file solution in PHP. Save it as index.php and open it in your browser through a local server such as XAMPP. The file shows the form and, when the form is submitted, calculates the number of nights, multiplies it by the nightly rate of the selected room and compares the result with the budget. I have kept the code short and readable so you can adapt it to your assignment; you may want to add more validation later, for example to make sure that the check-out date comes after the check-in date and that the fields are not empty, and to test the page with several inputs before you submit it.
+
+<?php
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+    $room = $_POST["room"];
+    $checkin = strtotime($_POST["checkin"]);
+    $checkout = strtotime($_POST["checkout"]);
+    $budget = $_POST["budget"];
+    switch ($room) {
+        case "standard": $price = 100; break;
+        case "deluxe": $price = 150; break;
+        case "suite": $price = 200; break;
+    }
+    $nights = ($checkout - $checkin) / 86400;
+    $total = $nights * $price;
+    echo "Total: $" . $total;
+    if ($total > $budget) { echo " (over budget)"; }
+}
+?>
+<form method="post">
+  <select name="room"><option value="standard">Standard</option><option value="deluxe">Deluxe</option><option value="suite">Suite</option></select>
+  <input type="date" name="checkin"><input type="date" name="checkout"><input type="text" name="budget">
+  <input type="submit">
+</form>
+
+Student: it says undefined index room when i open the page
+
+ChatGPT: That notice appears because the code reads $_POST["room"] when the page is first opened, before anything has been submitted. In the version above the calculation is wrapped in a check of $_SERVER["REQUEST_METHOD"], which prevents that; make sure the whole block from if ($_SERVER... to the closing brace is present and that the form uses method="post". If the notice still appears, you may have an older copy of the file open, so save it again and reload the page. Once the form is submitted the values exist and the notice disappears. It is also a good idea to test the page with an empty form and with the check-out date before the check-in date, because at the moment the script does not verify either of those cases and will simply print a wrong or negative total.
+
+Student: ok thanks it works

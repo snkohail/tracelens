@@ -1,0 +1,9 @@
+check,students_implementing,percent
+Empty-field check,20,58.8
+Type validation,14,41.2
+Input sanitisation,7,20.6
+Check-in before check-out,15,44.1
+Past-date rejection,6,17.6
+Nights calculation,31,91.2
+Room-price mapping,30,88.2
+Budget comparison,29,85.3
